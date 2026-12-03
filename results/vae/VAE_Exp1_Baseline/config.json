@@ -1,0 +1,12 @@
+{
+    "exp_name": "VAE_Exp1_Baseline",
+    "latent_dim": 128,
+    "num_epochs": 30,
+    "lr": 0.001,
+    "beta": 1.0,
+    "base_channels": 32,
+    "seed": 42,
+    "final_total_loss": 660.0077382180333,
+    "final_recon_loss": 504.6190445491662,
+    "final_kl_loss": 155.38869357264699
+}

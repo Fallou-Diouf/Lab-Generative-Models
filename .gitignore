@@ -1,0 +1,14 @@
+# Environnement virtuel et caches Python
+venv_genai/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.json
+pokemon.zip
+
+# Checkpoints et dossiers temporaires Hugging Face (trop lourds pour GitHub)
+results_*/
+tmp_*/
+wandb/
+pokemon/

@@ -1,0 +1,12 @@
+{
+    "exp_name": "VAE_Exp4_BN_Cap64",
+    "latent_dim": 128,
+    "num_epochs": 40,
+    "lr": 0.001,
+    "beta": 1.0,
+    "base_channels": 64,
+    "seed": 42,
+    "final_total_loss": 532.3495978766904,
+    "final_recon_loss": 357.28596132411263,
+    "final_kl_loss": 175.06363491683499
+}

@@ -1,0 +1,12 @@
+{
+    "exp_name": "VAE_Exp2_Latent16",
+    "latent_dim": 16,
+    "num_epochs": 30,
+    "lr": 0.001,
+    "beta": 1.0,
+    "base_channels": 32,
+    "seed": 42,
+    "final_total_loss": 835.154140276683,
+    "final_recon_loss": 778.500010006897,
+    "final_kl_loss": 56.65412793644697
+}
