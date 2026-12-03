@@ -20,11 +20,9 @@ Ce dépôt contient l'implémentation PyTorch, les expérimentations paramétriq
 
 ```text
 Lab-Generative-Models/
-├── Lab_VAE_GAN.ipynb                  # Notebook principal complété (code, courbes et analyses)
-├── main.tex                           # Source LaTeX du rapport d'expériences
+├── Lab_VAE_GAN.ipynb                  # Notebook principal complété 
 ├── README.md                          # Documentation du projet
 └── results/
-    ├── logopariscite.png              # Logo académique
     ├── vae/
     │   ├── VAE_Exp1_Baseline/         # latent_dim=128, beta=1.0, 30 époques
     │   ├── VAE_Exp2_Latent16/         # latent_dim=16, beta=1.0, 30 époques
